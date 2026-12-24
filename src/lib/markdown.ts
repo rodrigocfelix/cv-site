@@ -22,7 +22,12 @@ function markdown(part: Block): string {
     case "entry":
       return entry(part);
     case "tags":
-      return line(part.tags.join(" · "));
+      return [
+        part.label && `**${escapeText(part.label)}**`,
+        line(part.tags.join(" · ")),
+      ]
+        .filter(Boolean)
+        .join("\n\n");
   }
 }
 

@@ -26,6 +26,18 @@ export interface EducationEntry {
   end: string | null;
 }
 
+export interface SkillGroup {
+  label: string;
+  skills: string[];
+}
+
+export interface Certification {
+  title: string;
+  issuer: string;
+  date: string;
+  link?: string;
+}
+
 export interface Project {
   title: string;
   techStack: string[];
@@ -49,7 +61,8 @@ export interface ResumeData {
   };
   education: EducationEntry[];
   work: WorkEntry[];
-  skills: string[];
+  certifications: Certification[];
+  skills: SkillGroup[];
   hobbies: string[];
   projects: Project[];
 }

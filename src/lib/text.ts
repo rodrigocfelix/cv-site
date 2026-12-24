@@ -42,7 +42,10 @@ function layout(part: Block): Line[] {
     case "entry":
       return entry(part);
     case "tags":
-      return wrap(tags(part.tags, "plain"), MEASURE);
+      return [
+        ...(part.label ? wrap([run(part.label, "bold")], MEASURE) : []),
+        ...wrap(tags(part.tags, "plain"), MEASURE),
+      ];
   }
 }
 

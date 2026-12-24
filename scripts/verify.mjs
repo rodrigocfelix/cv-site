@@ -128,6 +128,7 @@ const showing = (title) =>
 const entryName = {
   work: ({ company }) => company,
   education: ({ school }) => school,
+  certifications: ({ title }) => title,
   projects: ({ title }) => title,
 };
 const entryNames = Object.keys(SECTION_TITLES)
@@ -139,6 +140,7 @@ const dataLinks = [
   RESUME_DATA.personalWebsiteUrl,
   ...RESUME_DATA.contact.social.map(({ url }) => url),
   ...RESUME_DATA.work.map(({ link }) => link),
+  ...RESUME_DATA.certifications.map(({ link }) => link),
   ...RESUME_DATA.projects.map(({ link }) => link),
 ].filter(Boolean);
 
@@ -380,7 +382,12 @@ const checks = [
     "tag separators keep the dot on the tag's line",
     () => {
       const tagLists = {
-        "List of skills": [RESUME_DATA.skills],
+        ...Object.fromEntries(
+          RESUME_DATA.skills.map(({ label, skills }) => [
+            `${label} skills`,
+            [skills],
+          ])
+        ),
         "Technologies used": [
           ...RESUME_DATA.work.map(({ badges }) => badges),
           ...RESUME_DATA.projects.map(({ techStack }) => techStack),
@@ -392,7 +399,10 @@ const checks = [
         const expected = filled.reduce((sum, tags) => sum + tags.length - 1, 0);
         const lists =
           html.match(
-            new RegExp(`<ul\\b[^>]*aria-label="${label}".*?</ul>`, "gs")
+            new RegExp(
+              `<ul\\b[^>]*aria-label="${label.replaceAll("&", "&amp;")}".*?</ul>`,
+              "gs"
+            )
           ) ?? [];
         const separators = lists.flatMap((list) =>
           [

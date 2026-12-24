@@ -3,6 +3,7 @@ import { CommandMenu } from "@/components/command-menu";
 import { RESUME_DATA } from "@/data/resume-data";
 import { getContactLinks, getSections, type SectionKey } from "@/lib/resume";
 import { generateResumeStructuredData } from "@/lib/structured-data";
+import { Certifications } from "./components/certifications";
 import { Education } from "./components/education";
 import { Header } from "./components/header";
 import { Hobbies } from "./components/hobbies";
@@ -20,6 +21,9 @@ export default function ResumePage() {
     summary: <Summary summary={RESUME_DATA.summary} />,
     work: <WorkExperience work={RESUME_DATA.work} />,
     education: <Education education={RESUME_DATA.education} />,
+    certifications: (
+      <Certifications certifications={RESUME_DATA.certifications} />
+    ),
     skills: <Skills skills={RESUME_DATA.skills} />,
     hobbies: <Hobbies hobbies={RESUME_DATA.hobbies} />,
     projects: <Projects projects={RESUME_DATA.projects} />,

@@ -11,6 +11,7 @@ export function generateResumeStructuredData() {
     contact,
     work,
     education,
+    certifications,
     skills,
   } = RESUME_DATA;
   const currentRole = getCurrentRole(work);
@@ -41,7 +42,13 @@ export function generateResumeStructuredData() {
         "@type": "EducationalOrganization",
         name: school,
       })),
-      knowsAbout: skills,
+      hasCredential: certifications.map(({ title, issuer, link }) => ({
+        "@type": "EducationalOccupationalCredential",
+        name: title,
+        url: link,
+        recognizedBy: { "@type": "Organization", name: issuer },
+      })),
+      knowsAbout: [...new Set(skills.flatMap(({ skills }) => skills))],
     },
   };
 }

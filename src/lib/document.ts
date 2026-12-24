@@ -36,7 +36,7 @@ export type Block =
   | { kind: "heading"; text: string }
   | { kind: "paragraph"; inlines: Inline[] }
   | ({ kind: "entry" } & Entry)
-  | { kind: "tags"; tags: string[] };
+  | { kind: "tags"; tags: string[]; label?: string };
 
 const web = (href: string): Link => ({ href, url: displayUrl(href) });
 
@@ -65,7 +65,22 @@ const sections: Record<SectionKey, (data: ResumeData) => Block[]> = {
       highlights: [],
       tags: [],
     })),
-  skills: ({ skills }) => [{ kind: "tags", tags: skills }],
+  certifications: ({ certifications }) =>
+    certifications.map((certification) => ({
+      kind: "entry",
+      name: certification.title,
+      link: certification.link ? web(certification.link) : undefined,
+      dates: certification.date,
+      role: certification.issuer,
+      highlights: [],
+      tags: [],
+    })),
+  skills: ({ skills }) =>
+    skills.map((group) => ({
+      kind: "tags",
+      tags: [...group.skills],
+      label: group.label,
+    })),
   hobbies: ({ hobbies }) => [{ kind: "tags", tags: hobbies }],
   projects: ({ projects }) =>
     projects.map((project) => ({
