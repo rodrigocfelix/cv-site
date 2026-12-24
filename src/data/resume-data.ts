@@ -8,7 +8,7 @@ export const RESUME_DATA: ResumeData = {
   about:
     "Computer Science and Engineering graduate currently working as a DevOps Engineer and Scrum Master at Critical TechWorks.",
   summary:
-    "I'm a Computer Science and Engineering graduate with a passion for technology and continuous learning. During my master's degree I balanced part-time work with my studies, and since completing my thesis, I've been working full-time in the tech industry. I'm highly motivated and like to challenge myself with complex problems. I have a strong background in cloud computing (mainly AWS), DevOps and infrastructure as code, as well as hands-on experience with backend development in Python, Java (Spring) and Quarkus. I'm also a certified Scrum Master (PSM I) and act as Scrum Master in my team.",
+    "Computer Science and Engineering graduate with a strong background in cloud computing (mainly AWS), DevOps and infrastructure as code, plus hands-on backend development in Python, Java (Spring) and Quarkus. I like complex problems, I'm a certified Scrum Master (PSM I) and I act as Scrum Master in my team.",
   avatar,
   siteUrl: "https://cv.rcfelix.pt",
   personalWebsiteUrl: "https://rcfelix.pt",
@@ -51,7 +51,7 @@ export const RESUME_DATA: ResumeData = {
       start: "2025",
       end: null,
       description:
-        "In my current role, I work on a cloud platform that runs large-scale compute workloads on AWS, contributing to BMW Group's 3D environment simulators. I primarily focus on the infrastructure and DevOps side, managing multi-account, multi-environment deployments with Terraform and automating them with GitHub Actions. I took ownership of the batch compute layer (GPU support, shared compute with per-team cost allocation and zero-downtime releases), of secure cross-team data access on S3, and of security and vulnerability remediation. I also develop serverless backend services in Python (AWS Lambda, API Gateway), handle releases and environment migrations, and onboard new teams onto the platform. Through code reviews and architecture decisions, I also work closely with the platform's event-driven orchestration (AWS Step Functions), its observability stack (CloudWatch, Athena, Grafana) and its automated quality and release pipeline. Alongside development, I act as the team's Scrum Master, facilitating the Agile ceremonies.",
+        "In my current role, I work on a cloud platform that runs large-scale compute workloads on AWS, contributing to BMW Group's 3D environment simulators. On the infrastructure and DevOps side I manage multi-account, multi-environment deployments with Terraform and GitHub Actions, and I took ownership of the batch compute layer (GPU support, shared compute with per-team cost allocation, zero-downtime releases), secure cross-team data access on S3, and security and vulnerability remediation. I also develop serverless backend services in Python (AWS Lambda, API Gateway), handle releases and environment migrations, onboard new teams, and work with the platform's event-driven orchestration (AWS Step Functions), observability (CloudWatch, Athena, Grafana) and release pipeline. Alongside development, I act as the team's Scrum Master, facilitating the Agile ceremonies.",
     },
     {
       company: "Link Consulting",
