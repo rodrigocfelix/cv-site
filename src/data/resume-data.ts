@@ -150,6 +150,7 @@ export const RESUME_DATA: ResumeData = {
   ],
   hobbies: [
     "DIY Electronics",
+    "Electrical Installations",
     "Home Automation",
     "Tech",
     "Running",
