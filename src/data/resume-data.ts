@@ -57,9 +57,9 @@ export const RESUME_DATA: ResumeData = {
       company: "Link Consulting",
       link: "https://linkconsulting.com/",
       badges: ["Remote"],
-      title: "Consultant",
-      start: "2024",
-      end: "2025",
+      title: "Software Engineer",
+      start: "February 2024",
+      end: "August 2025",
       description:
         "In this role, I primarily focused on the DevOps aspect of our project, utilizing mostly ArgoCD and GitHub Actions. I also took ownership of building and maintaining a monitoring stack for our Kubernetes clusters using tools such as Promtail, Loki and Grafana. Additionally, I sometimes contributed to backend development using Java with Spring.",
     },
