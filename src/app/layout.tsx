@@ -1,4 +1,3 @@
-import { Analytics } from "@vercel/analytics/react";
 import { GeistMono } from "geist/font/mono";
 import type { Metadata, Viewport } from "next";
 
@@ -65,10 +64,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={GeistMono.variable}>
-      <body>
-        {children}
-        <Analytics />
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
