@@ -4,6 +4,10 @@ import { ImageResponse } from "next/og";
 import { RESUME_DATA } from "@/data/resume-data";
 import { getCurrentRole, getPageTitle } from "@/lib/resume";
 
+// Required so the OG image is rendered once at build time and can be exported
+// as a static file (`output: "export"` is used for the GitHub Pages deploy).
+export const dynamic = "force-static";
+
 export const alt = getPageTitle(RESUME_DATA);
 export const size = {
   width: 1200,

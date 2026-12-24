@@ -1,39 +1,50 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // This fork is deployed to GitHub Pages, which only serves static files.
+  output: "export",
+  images: {
+    unoptimized: true,
+  },
   poweredByHeader: false,
   async rewrites() {
     return {
       beforeFiles: [
         {
-          source: '/',
-          has: [{ type: 'header', key: 'accept', value: '.*text/markdown.*' }],
-          destination: '/index.md'
+          source: "/",
+          has: [{ type: "header", key: "accept", value: ".*text/markdown.*" }],
+          destination: "/index.md",
         },
         {
-          source: '/',
-          has: [{ type: 'header', key: 'user-agent', value: '(?:curl|HTTPie|xh)/.*' }],
-          destination: '/index.txt'
-        }
-      ]
+          source: "/",
+          has: [
+            {
+              type: "header",
+              key: "user-agent",
+              value: "(?:curl|HTTPie|xh)/.*",
+            },
+          ],
+          destination: "/index.txt",
+        },
+      ],
     };
   },
   async headers() {
     return [
       {
-        source: '/:path*',
+        source: "/:path*",
         headers: [
           {
-            key: 'X-Content-Type-Options',
-            value: 'nosniff'
+            key: "X-Content-Type-Options",
+            value: "nosniff",
           },
           {
-            key: 'X-Frame-Options',
-            value: 'SAMEORIGIN'
-          }
-        ]
-      }
+            key: "X-Frame-Options",
+            value: "SAMEORIGIN",
+          },
+        ],
+      },
     ];
   },
-}
+};
 
-module.exports = nextConfig
+module.exports = nextConfig;
