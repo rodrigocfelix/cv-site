@@ -105,7 +105,7 @@ export function Header() {
     <header className="flex items-center justify-between gap-x-4">
       <div className="flex-1 space-y-1.5 print:space-y-1">
         <h1
-          className="font-pixel text-[28px] leading-none sm:text-[32px]"
+          className="text-[28px] font-medium leading-none sm:text-[32px]"
           id="resume-name"
         >
           {RESUME_DATA.name}

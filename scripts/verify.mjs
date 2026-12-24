@@ -454,11 +454,11 @@ const checks = [
     },
   ],
   [
-    "preloads only the two fonts the page uses",
+    "preloads only the font the page uses",
     () => {
       const fonts =
         html.match(/<link rel="preload" href="[^"]*" as="font"/g)?.length ?? 0;
-      if (fonts !== 2) return `preloads ${fonts}`;
+      if (fonts !== 1) return `preloads ${fonts}`;
     },
   ],
   [
