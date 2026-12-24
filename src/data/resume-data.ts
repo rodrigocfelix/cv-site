@@ -91,6 +91,12 @@ export const RESUME_DATA: ResumeData = {
       date: "June 2026",
       link: "https://scrum.org/certificates/1327413",
     },
+    {
+      title: "German A1.1",
+      issuer: "International House Porto",
+      date: "July 2026",
+      link: "https://cv.rcfelix.pt/certificates/german-a1-1.pdf",
+    },
   ],
   skills: [
     {
