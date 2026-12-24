@@ -159,6 +159,8 @@ export const RESUME_DATA: ResumeData = {
     "Handball",
     "Gaming",
     "Simracing",
+    "Ski",
+    "Snowboard",
   ],
   projects: [],
 };
