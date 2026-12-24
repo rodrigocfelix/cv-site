@@ -67,7 +67,7 @@ export const RESUME_DATA: ResumeData = {
       company: "Link Consulting",
       link: "https://linkconsulting.com/",
       badges: ["Remote", "Part-time"],
-      title: "Junior Consultant",
+      title: "Consultant",
       start: "2021",
       end: "2024",
       description:
