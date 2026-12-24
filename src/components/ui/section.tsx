@@ -11,10 +11,10 @@ interface SectionProps {
 export function Section({ title, titleId, className, children }: SectionProps) {
   return (
     <section
-      className={cn("flex min-h-0 flex-col gap-y-3 print:gap-y-1", className)}
+      className={cn("flex min-h-0 flex-col gap-y-3 print:gap-y-0.5", className)}
     >
       <h2
-        className="text-sm lowercase leading-[1.4] text-muted-foreground print:leading-tight"
+        className="text-sm lowercase leading-[1.4] text-muted-foreground print:text-[12px] print:leading-tight"
         id={titleId}
       >
         {title}

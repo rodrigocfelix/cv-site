@@ -13,7 +13,7 @@ export function Summary({ summary, className }: AboutProps) {
       titleId="about-section"
       className={className}
     >
-      <div className="text-pretty text-sm text-body print:text-[12px] print:leading-tight">
+      <div className="text-pretty text-sm text-body print:text-[11px] print:leading-tight">
         {summary}
       </div>
     </Section>

@@ -10,9 +10,12 @@ interface SkillsProps {
 export function Skills({ skills }: SkillsProps) {
   return (
     <Section title={SECTION_TITLES.skills} titleId="skills-section">
-      <div className="space-y-4 print:space-y-1.5">
+      <div className="space-y-4 print:columns-2 print:space-y-0 print:gap-x-6">
         {skills.map((group) => (
-          <article key={group.label} className="print:break-inside-avoid">
+          <article
+            key={group.label}
+            className="print:mb-1.5 print:break-inside-avoid"
+          >
             <h3 className="text-sm font-medium leading-snug print:leading-none">
               {group.label}
             </h3>
