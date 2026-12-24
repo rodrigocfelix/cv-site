@@ -100,6 +100,17 @@ export const RESUME_DATA: ResumeData = {
     "Java",
     "Agile",
   ],
+  hobbies: [
+    "DIY Electronics",
+    "Home Automation",
+    "Tech",
+    "Running",
+    "Cycling",
+    "Swimming",
+    "Handball",
+    "Gaming",
+    "Simracing",
+  ],
   projects: [],
 };
 
@@ -108,5 +119,6 @@ export const SECTION_TITLES = {
   work: "Work Experience",
   education: "Education",
   skills: "Skills",
+  hobbies: "Hobbies & Interests",
   projects: "Side projects",
 } satisfies Partial<Record<keyof ResumeData, string>>;

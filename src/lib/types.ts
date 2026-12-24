@@ -50,5 +50,6 @@ export interface ResumeData {
   education: EducationEntry[];
   work: WorkEntry[];
   skills: string[];
+  hobbies: string[];
   projects: Project[];
 }
