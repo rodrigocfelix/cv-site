@@ -72,7 +72,7 @@ interface WorkExperienceProps {
 export function WorkExperience({ work }: WorkExperienceProps) {
   return (
     <Section title={SECTION_TITLES.work} titleId="work-experience">
-      <div className="space-y-8 print:space-y-1">
+      <div className="space-y-8 print:space-y-0.5">
         {work.map((item) => (
           <article
             key={`${item.company}-${item.start}`}
