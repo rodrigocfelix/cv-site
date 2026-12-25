@@ -10,7 +10,7 @@ export const RESUME_DATA: ResumeData = {
   summary:
     "Computer Science and Engineering graduate with a strong background in cloud computing (mainly AWS), DevOps and infrastructure as code, plus hands-on backend development in Python, Java (Spring) and Quarkus. I like complex problems, I'm a certified Scrum Master (PSM I) and I act as Scrum Master in my team.",
   avatar,
-  siteUrl: "https://cv.rcfelix.pt",
+  siteUrl: "https://rcfelix.pt",
   personalWebsiteUrl: "https://rcfelix.pt",
   contact: {
     email: "me@rcfelix.pt",
