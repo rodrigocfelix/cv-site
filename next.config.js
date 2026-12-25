@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // This fork is deployed to GitHub Pages, which only serves static files.
+  // Deployed to Cloudflare Pages (rcfelix.pt), which only serves static files.
   output: "export",
   images: {
     unoptimized: true,
